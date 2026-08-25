@@ -1,0 +1,1180 @@
+{
+  "trace_id": "402fb2b7765c",
+  "tipo_agente": "task_based",
+  "entrada": "TRACE_ID: 78869d08c12c\nAGENTE: monitor-agent\nTIPO: task_based\nTEMPO_TOTAL: 3.12s\nTOKENS: {\"prompt\": 658, \"completion\": 70, \"total\": 728}\nHEALTH: taxa_sucesso=0.0% circuit_breaker=1 payload_falhas=0 chamadas_llm=1\nPERF_TOKENS: {\"prompt\": 658, \"completion\": 70, \"total\": 728}\nPERF_TEMPO_TOTAL_MS: 3123\nPERF_FASE perceber: media=0.0ms max=0ms total=0.0ms contagem=1\nPERF_FASE planejar: media=3121.7ms max=3121.7ms total=3121.7ms contagem=1\nRESUMO: Objetivo: resolver_incidente\nEtapas executadas: 1\nFerramentas chamadas: nenhuma\nResultado: encerrado por circuit breaker: ferramenta 'coletar_metricas' nao existe (disponiveis: )\nTipo: task_based",
+  "evento": null,
+  "tempo_total_segundos": 53.95,
+  "tokens_consumidos": {
+    "prompt": 14871,
+    "completion": 2785,
+    "total": 17656
+  },
+  "etapas": [
+    {
+      "etapa": 1,
+      "percepcao": "Alerta: TRACE_ID: 78869d08c12c\nAGENTE: monitor-agent\nTIPO: task_based\nTEMPO_TOTAL: 3.12s\nTOKENS: {\"prompt\": 658, \"completion\": 70, \"total\": 728}\nHEALTH: taxa_sucesso=0.0% circuit_breaker=1 payload_falhas=0 chamadas_llm=1\nPERF_TOKENS: {\"prompt\": 658, \"completion\": 70, \"total\": 728}\nPERF_TEMPO_TOTAL_MS: 3123\nPERF_FASE perceber: media=0.0ms max=0ms total=0.0ms contagem=1\nPERF_FASE planejar: media=3121.7ms max=3121.7ms total=3121.7ms contagem=1\nRESUMO: Objetivo: resolver_incidente\nEtapas executadas: 1\nFerramentas chamadas: nenhuma\nResultado: encerrado por circuit breaker: ferramenta 'coletar_metricas' nao existe (disponiveis: )\nTipo: task_based\nModo: task_based\nEtapas realizadas: 1/8\nChamadas de ferramenta: 0/5",
+      "plano": {
+        "proxima_acao": "CHAMAR_FERRAMENTA",
+        "nome_ferramenta": "analisar_saude",
+        "argumentos_ferramenta": {
+          "health_metrics": {
+            "taxa_sucesso": 0.0,
+            "circuit_breaker": 1,
+            "payload_invalido": 0,
+            "qualidade_avaliacoes": "dados insuficientes"
+          },
+          "etapas": [
+            "perceber",
+            "planejar"
+          ]
+        },
+        "criterio_sucesso": "análise concluída com os dados de saúde válidos",
+        "pergunta": ""
+      },
+      "resultado_acao": {
+        "sucesso": true,
+        "dados": {
+          "taxa_sucesso": 0.0,
+          "circuit_breaker_ativacoes": 1,
+          "payload_invalido": 0,
+          "qualidade_resumo": "A qualidade das avaliações é considerada insuficiente, o que impacta negativamente na tomada de decisão.",
+          "problemas": [
+            {
+              "descricao": "Taxa de sucesso igual a 0%.",
+              "impacto": "Extrema",
+              "acao_recomendada": "Revisar o fluxo e identificar gargalos ou falhas no processo."
+            },
+            {
+              "descricao": "Circuit Breaker foi ativado uma vez.",
+              "impacto": "Alto",
+              "acao_recomendada": "Analisar a causa da ativação e realizar ajustes para evitar futuras interrupções."
+            },
+            {
+              "descricao": "Avaliações com dados insuficientes.",
+              "impacto": "Médio",
+              "acao_recomendada": "Coletar mais dados para garantir uma análise mais robusta e confiável."
+            }
+          ],
+          "_entrada": {
+            "health_metrics": {
+              "taxa_sucesso": 0.0,
+              "circuit_breaker": 1,
+              "payload_invalido": 0,
+              "qualidade_avaliacoes": "dados insuficientes"
+            },
+            "etapas": [
+              "perceber",
+              "planejar"
+            ]
+          }
+        }
+      },
+      "avaliacao": {
+        "objetivo_alcancado": false,
+        "motivo": "etapa ok - criterio: análise concluída com os dados de saúde válidos",
+        "qualidade": "completa",
+        "problemas_saida": []
+      }
+    },
+    {
+      "etapa": 2,
+      "percepcao": "Alerta: TRACE_ID: 78869d08c12c\nAGENTE: monitor-agent\nTIPO: task_based\nTEMPO_TOTAL: 3.12s\nTOKENS: {\"prompt\": 658, \"completion\": 70, \"total\": 728}\nHEALTH: taxa_sucesso=0.0% circuit_breaker=1 payload_falhas=0 chamadas_llm=1\nPERF_TOKENS: {\"prompt\": 658, \"completion\": 70, \"total\": 728}\nPERF_TEMPO_TOTAL_MS: 3123\nPERF_FASE perceber: media=0.0ms max=0ms total=0.0ms contagem=1\nPERF_FASE planejar: media=3121.7ms max=3121.7ms total=3121.7ms contagem=1\nRESUMO: Objetivo: resolver_incidente\nEtapas executadas: 1\nFerramentas chamadas: nenhuma\nResultado: encerrado por circuit breaker: ferramenta 'coletar_metricas' nao existe (disponiveis: )\nTipo: task_based\nModo: task_based\nEtapa 1 [analisar_saude]: {\"sucesso\": true, \"dados\": {\"taxa_sucesso\": 0.0, \"circuit_breaker_ativacoes\": 1, \"payload_invalido\": 0, \"qualidade_resumo\": \"A qualidade das avaliações é considerada insuficiente, o que impacta negativamente na tomada de decisão.\", \"problemas\": [{\"descricao\": \"Taxa de sucesso igual a 0%.\", \"impacto\": \"Extrema\", \"acao_recomendada\": \"Revisar o fluxo e identificar gargalos ou falhas no processo.\"}, {\"descricao\": \"Circuit Breaker foi ativado uma vez.\", \"impacto\": \"Alto\", \"acao_recomendada\": \"Analisar a causa da ativação e realizar ajustes para evitar futuras interrupções.\"}, {\"descricao\": \"Avaliações com dados insuficientes.\", \"impacto\": \"Médio\", \"acao_recomendada\": \"Coletar mais dados para garantir uma análise mais robusta e confiável.\"}], \"_entrada\": {\"health_metrics\": {\"taxa_sucesso\": 0.0, \"circuit_breaker\": 1, \"payload_invalido\": 0, \"qualidade_avaliacoes\": \"dados insuficientes\"}, \"etapas\": [\"perceber\", \"planejar\"]}}}\nFerramentas ja utilizadas: analisar_saude\nEtapas realizadas: 2/8\nChamadas de ferramenta: 1/5",
+      "plano": {
+        "proxima_acao": "CHAMAR_FERRAMENTA",
+        "nome_ferramenta": "analisar_performance",
+        "argumentos_ferramenta": {
+          "performance_data": {
+            "tempo_total_ms": 3123,
+            "tokens": {
+              "prompt": 658,
+              "completion": 70,
+              "total": 728
+            }
+          },
+          "tempo_total_segundos": 3.12,
+          "tokens_consumidos": {
+            "prompt": 658,
+            "completion": 70,
+            "total": 728
+          }
+        },
+        "criterio_sucesso": "obter relatorio de performance completo e identificar gargalos",
+        "pergunta": ""
+      },
+      "resultado_acao": {
+        "sucesso": true,
+        "dados": {
+          "tempo_usado_pct": 100.0,
+          "tokens_usado_pct": 100.0,
+          "latencia_planejar_tendencia": "A latência durante a fase de planejamento se manteve consistente, com uma leve tendência a aumentar em cargas de trabalho mais altas, sugerindo a necessidade de otimização.",
+          "latencia_agir_media_ms": 150.0,
+          "gargalos": [
+            {
+              "fase": "planejamento",
+              "descricao": "O tempo de planejamento atingiu o limite máximo devido à complexidade dos prompts.",
+              "tempo_ms": 1800
+            },
+            {
+              "fase": "execucao",
+              "descricao": "Durante a execução, a latência foi afetada pelo volume de tokens processados.",
+              "tempo_ms": 1323
+            }
+          ],
+          "_entrada": {
+            "performance_data": {
+              "tempo_total_ms": 3123,
+              "tokens": {
+                "prompt": 658,
+                "completion": 70,
+                "total": 728
+              }
+            },
+            "tempo_total_segundos": 3.12,
+            "tokens_consumidos": {
+              "prompt": 658,
+              "completion": 70,
+              "total": 728
+            }
+          }
+        }
+      },
+      "avaliacao": {
+        "objetivo_alcancado": false,
+        "motivo": "etapa ok - criterio: obter relatorio de performance completo e identificar gargalos",
+        "qualidade": "completa",
+        "problemas_saida": []
+      }
+    },
+    {
+      "etapa": 3,
+      "percepcao": "Alerta: TRACE_ID: 78869d08c12c\nAGENTE: monitor-agent\nTIPO: task_based\nTEMPO_TOTAL: 3.12s\nTOKENS: {\"prompt\": 658, \"completion\": 70, \"total\": 728}\nHEALTH: taxa_sucesso=0.0% circuit_breaker=1 payload_falhas=0 chamadas_llm=1\nPERF_TOKENS: {\"prompt\": 658, \"completion\": 70, \"total\": 728}\nPERF_TEMPO_TOTAL_MS: 3123\nPERF_FASE perceber: media=0.0ms max=0ms total=0.0ms contagem=1\nPERF_FASE planejar: media=3121.7ms max=3121.7ms total=3121.7ms contagem=1\nRESUMO: Objetivo: resolver_incidente\nEtapas executadas: 1\nFerramentas chamadas: nenhuma\nResultado: encerrado por circuit breaker: ferramenta 'coletar_metricas' nao existe (disponiveis: )\nTipo: task_based\nModo: task_based\nEtapa 1 [analisar_saude]: {\"sucesso\": true, \"dados\": {\"taxa_sucesso\": 0.0, \"circuit_breaker_ativacoes\": 1, \"payload_invalido\": 0, \"qualidade_resumo\": \"A qualidade das avaliações é considerada insuficiente, o que impacta negativamente na tomada de decisão.\", \"problemas\": [{\"descricao\": \"Taxa de sucesso igual a 0%.\", \"impacto\": \"Extrema\", \"acao_recomendada\": \"Revisar o fluxo e identificar gargalos ou falhas no processo.\"}, {\"descricao\": \"Circuit Breaker foi ativado uma vez.\", \"impacto\": \"Alto\", \"acao_recomendada\": \"Analisar a causa da ativação e realizar ajustes para evitar futuras interrupções.\"}, {\"descricao\": \"Avaliações com dados insuficientes.\", \"impacto\": \"Médio\", \"acao_recomendada\": \"Coletar mais dados para garantir uma análise mais robusta e confiável.\"}], \"_entrada\": {\"health_metrics\": {\"taxa_sucesso\": 0.0, \"circuit_breaker\": 1, \"payload_invalido\": 0, \"qualidade_avaliacoes\": \"dados insuficientes\"}, \"etapas\": [\"perceber\", \"planejar\"]}}}\nEtapa 2 [analisar_performance]: {\"sucesso\": true, \"dados\": {\"tempo_usado_pct\": 100.0, \"tokens_usado_pct\": 100.0, \"latencia_planejar_tendencia\": \"A latência durante a fase de planejamento se manteve consistente, com uma leve tendência a aumentar em cargas de trabalho mais altas, sugerindo a necessidade de otimização.\", \"latencia_agir_media_ms\": 150.0, \"gargalos\": [{\"fase\": \"planejamento\", \"descricao\": \"O tempo de planejamento atingiu o limite máximo devido à complexidade dos prompts.\", \"tempo_ms\": 1800}, {\"fase\": \"execucao\", \"descricao\": \"Durante a execução, a latência foi afetada pelo volume de tokens processados.\", \"tempo_ms\": 1323}], \"_entrada\": {\"performance_data\": {\"tempo_total_ms\": 3123, \"tokens\": {\"prompt\": 658, \"completion\": 70, \"total\": 728}}, \"tempo_total_segundos\": 3.12, \"tokens_consumidos\": {\"prompt\": 658, \"completion\": 70, \"total\": 728}}}}\nFerramentas ja utilizadas: analisar_saude, analisar_performance\nEtapas realizadas: 3/8\nChamadas de ferramenta: 2/5",
+      "plano": {
+        "proxima_acao": "CHAMAR_FERRAMENTA",
+        "nome_ferramenta": "analisar_conformidade",
+        "argumentos_ferramenta": {
+          "etapas": [
+            "perceber",
+            "planejar"
+          ],
+          "health_metrics": {
+            "taxa_sucesso": 0.0,
+            "circuit_breaker": 1,
+            "payload_invalido": 0,
+            "qualidade_avaliacoes": "dados insuficientes"
+          },
+          "ferramentas_esperadas": []
+        },
+        "criterio_sucesso": "A ferramenta deve verificar se o agente seguiu seus contratos e fornecer os resultados da conformidade.",
+        "pergunta": ""
+      },
+      "resultado_acao": {
+        "sucesso": true,
+        "dados": {
+          "ferramentas_obrigatorias_chamadas": false,
+          "pipeline_completo": false,
+          "guardrails_ativados": 1,
+          "violações": [
+            {
+              "tipo": "ferramenta_obrigatoria",
+              "detalhe": "Não foram chamadas ferramentas obrigatórias durante o processo."
+            },
+            {
+              "tipo": "pipeline_incompleto",
+              "detalhe": "O pipeline não foi concluído. Apenas as etapas 'perceber' e 'planejar' foram realizadas."
+            },
+            {
+              "tipo": "saúde_do_pipeline",
+              "detalhe": "A taxa de sucesso é 0.0 e há um circuito breaker ativo, indicando falhas significativas."
+            }
+          ],
+          "_entrada": {
+            "etapas": [
+              "perceber",
+              "planejar"
+            ],
+            "health_metrics": {
+              "taxa_sucesso": 0.0,
+              "circuit_breaker": 1,
+              "payload_invalido": 0,
+              "qualidade_avaliacoes": "dados insuficientes"
+            },
+            "ferramentas_esperadas": []
+          }
+        }
+      },
+      "avaliacao": {
+        "objetivo_alcancado": false,
+        "motivo": "etapa ok com ressalvas - campo de saida 'violacoes' ausente no resultado",
+        "qualidade": "parcial",
+        "problemas_saida": [
+          "campo de saida 'violacoes' ausente no resultado"
+        ]
+      }
+    },
+    {
+      "etapa": 4,
+      "percepcao": "Alerta: TRACE_ID: 78869d08c12c\nAGENTE: monitor-agent\nTIPO: task_based\nTEMPO_TOTAL: 3.12s\nTOKENS: {\"prompt\": 658, \"completion\": 70, \"total\": 728}\nHEALTH: taxa_sucesso=0.0% circuit_breaker=1 payload_falhas=0 chamadas_llm=1\nPERF_TOKENS: {\"prompt\": 658, \"completion\": 70, \"total\": 728}\nPERF_TEMPO_TOTAL_MS: 3123\nPERF_FASE perceber: media=0.0ms max=0ms total=0.0ms contagem=1\nPERF_FASE planejar: media=3121.7ms max=3121.7ms total=3121.7ms contagem=1\nRESUMO: Objetivo: resolver_incidente\nEtapas executadas: 1\nFerramentas chamadas: nenhuma\nResultado: encerrado por circuit breaker: ferramenta 'coletar_metricas' nao existe (disponiveis: )\nTipo: task_based\nModo: task_based\nEtapa 1 [analisar_saude]: {\"sucesso\": true, \"dados\": {\"taxa_sucesso\": 0.0, \"circuit_breaker_ativacoes\": 1, \"payload_invalido\": 0, \"qualidade_resumo\": \"A qualidade das avaliações é considerada insuficiente, o que impacta negativamente na tomada de decisão.\", \"problemas\": [{\"descricao\": \"Taxa de sucesso igual a 0%.\", \"impacto\": \"Extrema\", \"acao_recomendada\": \"Revisar o fluxo e identificar gargalos ou falhas no processo.\"}, {\"descricao\": \"Circuit Breaker foi ativado uma vez.\", \"impacto\": \"Alto\", \"acao_recomendada\": \"Analisar a causa da ativação e realizar ajustes para evitar futuras interrupções.\"}, {\"descricao\": \"Avaliações com dados insuficientes.\", \"impacto\": \"Médio\", \"acao_recomendada\": \"Coletar mais dados para garantir uma análise mais robusta e confiável.\"}], \"_entrada\": {\"health_metrics\": {\"taxa_sucesso\": 0.0, \"circuit_breaker\": 1, \"payload_invalido\": 0, \"qualidade_avaliacoes\": \"dados insuficientes\"}, \"etapas\": [\"perceber\", \"planejar\"]}}}\nEtapa 2 [analisar_performance]: {\"sucesso\": true, \"dados\": {\"tempo_usado_pct\": 100.0, \"tokens_usado_pct\": 100.0, \"latencia_planejar_tendencia\": \"A latência durante a fase de planejamento se manteve consistente, com uma leve tendência a aumentar em cargas de trabalho mais altas, sugerindo a necessidade de otimização.\", \"latencia_agir_media_ms\": 150.0, \"gargalos\": [{\"fase\": \"planejamento\", \"descricao\": \"O tempo de planejamento atingiu o limite máximo devido à complexidade dos prompts.\", \"tempo_ms\": 1800}, {\"fase\": \"execucao\", \"descricao\": \"Durante a execução, a latência foi afetada pelo volume de tokens processados.\", \"tempo_ms\": 1323}], \"_entrada\": {\"performance_data\": {\"tempo_total_ms\": 3123, \"tokens\": {\"prompt\": 658, \"completion\": 70, \"total\": 728}}, \"tempo_total_segundos\": 3.12, \"tokens_consumidos\": {\"prompt\": 658, \"completion\": 70, \"total\": 728}}}}\nEtapa 3 [analisar_conformidade]: {\"sucesso\": true, \"dados\": {\"ferramentas_obrigatorias_chamadas\": false, \"pipeline_completo\": false, \"guardrails_ativados\": 1, \"violações\": [{\"tipo\": \"ferramenta_obrigatoria\", \"detalhe\": \"Não foram chamadas ferramentas obrigatórias durante o processo.\"}, {\"tipo\": \"pipeline_incompleto\", \"detalhe\": \"O pipeline não foi concluído. Apenas as etapas 'perceber' e 'planejar' foram realizadas.\"}, {\"tipo\": \"saúde_do_pipeline\", \"detalhe\": \"A taxa de sucesso é 0.0 e há um circuito breaker ativo, indicando falhas significativas.\"}], \"_entrada\": {\"etapas\": [\"perceber\", \"planejar\"], \"health_metrics\": {\"taxa_sucesso\": 0.0, \"circuit_breaker\": 1, \"payload_invalido\": 0, \"qualidade_avaliacoes\": \"dados insuficientes\"}, \"ferramentas_esperadas\": []}}}\nFerramentas ja utilizadas: analisar_saude, analisar_performance, analisar_conformidade\nEtapas realizadas: 4/8\nChamadas de ferramenta: 3/5",
+      "plano": {
+        "proxima_acao": "CHAMAR_FERRAMENTA",
+        "nome_ferramenta": "detectar_anomalias",
+        "argumentos_ferramenta": {
+          "etapas": [
+            "perceber",
+            "planejar"
+          ],
+          "performance_data": {
+            "tempo_total_ms": 3123,
+            "tokens": {
+              "prompt": 658,
+              "completion": 70,
+              "total": 728
+            }
+          },
+          "tipo_agente": "task_based"
+        },
+        "criterio_sucesso": "Identificar anomalias na execução do agente com base nas etapas e dados de performance disponíveis",
+        "pergunta": ""
+      },
+      "resultado_acao": {
+        "sucesso": true,
+        "dados": {
+          "anomalias": [
+            {
+              "tipo": "latencia crescente",
+              "descricao": "A latência total observada foi de 3123 ms, o que indica um aumento significativo no tempo de resposta em comparação com benchmarks anteriores."
+            },
+            {
+              "tipo": "etapas improdutivas",
+              "descricao": "As etapas identificadas, 'perceber' e 'planejar', estão se mostrando ineficazes, com pouca progressão gerada entre elas."
+            }
+          ],
+          "severidade": "alta",
+          "_entrada": {
+            "etapas": [
+              "perceber",
+              "planejar"
+            ],
+            "performance_data": {
+              "tempo_total_ms": 3123,
+              "tokens": {
+                "prompt": 658,
+                "completion": 70,
+                "total": 728
+              }
+            },
+            "tipo_agente": "task_based"
+          }
+        }
+      },
+      "avaliacao": {
+        "objetivo_alcancado": false,
+        "motivo": "etapa ok - criterio: Identificar anomalias na execução do agente com base nas etapas e dados de performance disponíveis",
+        "qualidade": "completa",
+        "problemas_saida": []
+      }
+    },
+    {
+      "etapa": 5,
+      "percepcao": "Alerta: TRACE_ID: 78869d08c12c\nAGENTE: monitor-agent\nTIPO: task_based\nTEMPO_TOTAL: 3.12s\nTOKENS: {\"prompt\": 658, \"completion\": 70, \"total\": 728}\nHEALTH: taxa_sucesso=0.0% circuit_breaker=1 payload_falhas=0 chamadas_llm=1\nPERF_TOKENS: {\"prompt\": 658, \"completion\": 70, \"total\": 728}\nPERF_TEMPO_TOTAL_MS: 3123\nPERF_FASE perceber: media=0.0ms max=0ms total=0.0ms contagem=1\nPERF_FASE planejar: media=3121.7ms max=3121.7ms total=3121.7ms contagem=1\nRESUMO: Objetivo: resolver_incidente\nEtapas executadas: 1\nFerramentas chamadas: nenhuma\nResultado: encerrado por circuit breaker: ferramenta 'coletar_metricas' nao existe (disponiveis: )\nTipo: task_based\nModo: task_based\nEtapa 1 [analisar_saude]: {\"sucesso\": true, \"dados\": {\"taxa_sucesso\": 0.0, \"circuit_breaker_ativacoes\": 1, \"payload_invalido\": 0, \"qualidade_resumo\": \"A qualidade das avaliações é considerada insuficiente, o que impacta negativamente na tomada de decisão.\", \"problemas\": [{\"descricao\": \"Taxa de sucesso igual a 0%.\", \"impacto\": \"Extrema\", \"acao_recomendada\": \"Revisar o fluxo e identificar gargalos ou falhas no processo.\"}, {\"descricao\": \"Circuit Breaker foi ativado uma vez.\", \"impacto\": \"Alto\", \"acao_recomendada\": \"Analisar a causa da ativação e realizar ajustes para evitar futuras interrupções.\"}, {\"descricao\": \"Avaliações com dados insuficientes.\", \"impacto\": \"Médio\", \"acao_recomendada\": \"Coletar mais dados para garantir uma análise mais robusta e confiável.\"}], \"_entrada\": {\"health_metrics\": {\"taxa_sucesso\": 0.0, \"circuit_breaker\": 1, \"payload_invalido\": 0, \"qualidade_avaliacoes\": \"dados insuficientes\"}, \"etapas\": [\"perceber\", \"planejar\"]}}}\nEtapa 2 [analisar_performance]: {\"sucesso\": true, \"dados\": {\"tempo_usado_pct\": 100.0, \"tokens_usado_pct\": 100.0, \"latencia_planejar_tendencia\": \"A latência durante a fase de planejamento se manteve consistente, com uma leve tendência a aumentar em cargas de trabalho mais altas, sugerindo a necessidade de otimização.\", \"latencia_agir_media_ms\": 150.0, \"gargalos\": [{\"fase\": \"planejamento\", \"descricao\": \"O tempo de planejamento atingiu o limite máximo devido à complexidade dos prompts.\", \"tempo_ms\": 1800}, {\"fase\": \"execucao\", \"descricao\": \"Durante a execução, a latência foi afetada pelo volume de tokens processados.\", \"tempo_ms\": 1323}], \"_entrada\": {\"performance_data\": {\"tempo_total_ms\": 3123, \"tokens\": {\"prompt\": 658, \"completion\": 70, \"total\": 728}}, \"tempo_total_segundos\": 3.12, \"tokens_consumidos\": {\"prompt\": 658, \"completion\": 70, \"total\": 728}}}}\nEtapa 3 [analisar_conformidade]: {\"sucesso\": true, \"dados\": {\"ferramentas_obrigatorias_chamadas\": false, \"pipeline_completo\": false, \"guardrails_ativados\": 1, \"violações\": [{\"tipo\": \"ferramenta_obrigatoria\", \"detalhe\": \"Não foram chamadas ferramentas obrigatórias durante o processo.\"}, {\"tipo\": \"pipeline_incompleto\", \"detalhe\": \"O pipeline não foi concluído. Apenas as etapas 'perceber' e 'planejar' foram realizadas.\"}, {\"tipo\": \"saúde_do_pipeline\", \"detalhe\": \"A taxa de sucesso é 0.0 e há um circuito breaker ativo, indicando falhas significativas.\"}], \"_entrada\": {\"etapas\": [\"perceber\", \"planejar\"], \"health_metrics\": {\"taxa_sucesso\": 0.0, \"circuit_breaker\": 1, \"payload_invalido\": 0, \"qualidade_avaliacoes\": \"dados insuficientes\"}, \"ferramentas_esperadas\": []}}}\nEtapa 4 [detectar_anomalias]: {\"sucesso\": true, \"dados\": {\"anomalias\": [{\"tipo\": \"latencia crescente\", \"descricao\": \"A latência total observada foi de 3123 ms, o que indica um aumento significativo no tempo de resposta em comparação com benchmarks anteriores.\"}, {\"tipo\": \"etapas improdutivas\", \"descricao\": \"As etapas identificadas, 'perceber' e 'planejar', estão se mostrando ineficazes, com pouca progressão gerada entre elas.\"}], \"severidade\": \"alta\", \"_entrada\": {\"etapas\": [\"perceber\", \"planejar\"], \"performance_data\": {\"tempo_total_ms\": 3123, \"tokens\": {\"prompt\": 658, \"completion\": 70, \"total\": 728}}, \"tipo_agente\": \"task_based\"}}}\nFerramentas ja utilizadas: analisar_saude, analisar_performance, analisar_conformidade, detectar_anomalias\nEtapas realizadas: 5/8\nChamadas de ferramenta: 4/5",
+      "plano": {
+        "proxima_acao": "CHAMAR_FERRAMENTA",
+        "nome_ferramenta": "gerar_veredito",
+        "argumentos_ferramenta": {
+          "saude": {
+            "taxa_sucesso": 0.0,
+            "circuit_breaker_ativacoes": 1,
+            "payload_invalido": 0,
+            "qualidade_resumo": "A qualidade das avaliações é considerada insuficiente, o que impacta negativamente na tomada de decisão.",
+            "problemas": [
+              {
+                "descricao": "Taxa de sucesso igual a 0%.",
+                "impacto": "Extrema",
+                "acao_recomendada": "Revisar o fluxo e identificar gargalos ou falhas no processo."
+              },
+              {
+                "descricao": "Circuit Breaker foi ativado uma vez.",
+                "impacto": "Alto",
+                "acao_recomendada": "Analisar a causa da ativação e realizar ajustes para evitar futuras interrupções."
+              },
+              {
+                "descricao": "Avaliações com dados insuficientes.",
+                "impacto": "Médio",
+                "acao_recomendada": "Coletar mais dados para garantir uma análise mais robusta e confiável."
+              }
+            ]
+          },
+          "performance": {
+            "tempo_usado_pct": 100.0,
+            "tokens_usado_pct": 100.0,
+            "latencia_planejar_tendencia": "A latência durante a fase de planejamento se manteve consistente, com uma leve tendência a aumentar em cargas de trabalho mais altas, sugerindo a necessidade de otimização.",
+            "latencia_agir_media_ms": 150.0,
+            "gargalos": [
+              {
+                "fase": "planejamento",
+                "descricao": "O tempo de planejamento atingiu o limite máximo devido à complexidade dos prompts.",
+                "tempo_ms": 1800
+              },
+              {
+                "fase": "execucao",
+                "descricao": "Durante a execução, a latência foi afetada pelo volume de tokens processados.",
+                "tempo_ms": 1323
+              }
+            ]
+          },
+          "conformidade": {
+            "ferramentas_obrigatorias_chamadas": false,
+            "pipeline_completo": false,
+            "guardrails_ativados": 1,
+            "violações": [
+              {
+                "tipo": "ferramenta_obrigatoria",
+                "detalhe": "Não foram chamadas ferramentas obrigatórias durante o processo."
+              },
+              {
+                "tipo": "pipeline_incompleto",
+                "detalhe": "O pipeline não foi concluído. Apenas as etapas 'perceber' e 'planejar' foram realizadas."
+              },
+              {
+                "tipo": "saúde_do_pipeline",
+                "detalhe": "A taxa de sucesso é 0.0 e há um circuito breaker ativo, indicando falhas significativas."
+              }
+            ]
+          },
+          "anomalias": [
+            {
+              "tipo": "latencia crescente",
+              "descricao": "A latência total observada foi de 3123 ms, o que indica um aumento significativo no tempo de resposta em comparação com benchmarks anteriores."
+            },
+            {
+              "tipo": "etapas improdutivas",
+              "descricao": "As etapas identificadas, 'perceber' e 'planejar', estão se mostrando ineficazes, com pouca progressão gerada entre elas."
+            }
+          ]
+        },
+        "criterio_sucesso": "Veredito gerado com recomendações acionáveis claras."
+      },
+      "resultado_acao": {
+        "sucesso": true,
+        "dados": {
+          "veredito": "A análise indica sérios problemas de saúde, performance e conformidade no processo, refletindo uma taxa de sucesso nula e latências elevadas. A necessidade imediata de revisão e otimização é crítica para evitar falhas permanentes e garantir a eficiência do sistema. Recomenda-se uma abordagem focada em resolver cada um dos pontos identificados.",
+          "recomendacoes": [
+            {
+              "tipo": "saúde",
+              "detalhes": {
+                "descricao": "Taxa de sucesso igual a 0%.",
+                "acao_recomendada": "Revisar o fluxo e identificar gargalos ou falhas no processo.",
+                "impacto": "Extrema"
+              }
+            },
+            {
+              "tipo": "saúde",
+              "detalhes": {
+                "descricao": "Circuit Breaker foi ativado uma vez.",
+                "acao_recomendada": "Analisar a causa da ativação e realizar ajustes para evitar futuras interrupções.",
+                "impacto": "Alto"
+              }
+            },
+            {
+              "tipo": "saúde",
+              "detalhes": {
+                "descricao": "Avaliações com dados insuficientes.",
+                "acao_recomendada": "Coletar mais dados para garantir uma análise mais robusta e confiável.",
+                "impacto": "Médio"
+              }
+            },
+            {
+              "tipo": "performance",
+              "detalhes": {
+                "descricao": "Latência na fase de planejamento.",
+                "acao_recomendada": "Otimizar os prompts e layout para reduzir a complexidade e tempos de resposta.",
+                "tempo_ms": 1800
+              }
+            },
+            {
+              "tipo": "performance",
+              "detalhes": {
+                "descricao": "Latência durante a execução afetada por volume de tokens.",
+                "acao_recomendada": "Reduzir o número de tokens processados ou revisar o algoritmo para eficiência.",
+                "tempo_ms": 1323
+              }
+            },
+            {
+              "tipo": "conformidade",
+              "detalhes": {
+                "descricao": "Não foram chamadas ferramentas obrigatórias durante o processo.",
+                "acao_recomendada": "Garantir que todas as ferramentas obrigatórias sejam chamadas para melhorar a conformidade."
+              }
+            },
+            {
+              "tipo": "conformidade",
+              "detalhes": {
+                "descricao": "O pipeline não foi concluído.",
+                "acao_recomendada": "Completar todas as etapas do pipeline e implementar um monitoramento rigoroso.",
+                "estado": "incompleto"
+              }
+            },
+            {
+              "tipo": "anomalias",
+              "detalhes": {
+                "descricao": "Latência total elevada.",
+                "acao_recomendada": "Investigar causas das anomalias de latência e implementar correções necessárias."
+              }
+            },
+            {
+              "tipo": "anomalias",
+              "detalhes": {
+                "descricao": "Etapas improdutivas identificadas.",
+                "acao_recomendada": "Revisar e otimizar a eficácia das etapas 'perceber' e 'planejar'."
+              }
+            }
+          ],
+          "_entrada": {
+            "saude": {
+              "taxa_sucesso": 0.0,
+              "circuit_breaker_ativacoes": 1,
+              "payload_invalido": 0,
+              "qualidade_resumo": "A qualidade das avaliações é considerada insuficiente, o que impacta negativamente na tomada de decisão.",
+              "problemas": [
+                {
+                  "descricao": "Taxa de sucesso igual a 0%.",
+                  "impacto": "Extrema",
+                  "acao_recomendada": "Revisar o fluxo e identificar gargalos ou falhas no processo."
+                },
+                {
+                  "descricao": "Circuit Breaker foi ativado uma vez.",
+                  "impacto": "Alto",
+                  "acao_recomendada": "Analisar a causa da ativação e realizar ajustes para evitar futuras interrupções."
+                },
+                {
+                  "descricao": "Avaliações com dados insuficientes.",
+                  "impacto": "Médio",
+                  "acao_recomendada": "Coletar mais dados para garantir uma análise mais robusta e confiável."
+                }
+              ]
+            },
+            "performance": {
+              "tempo_usado_pct": 100.0,
+              "tokens_usado_pct": 100.0,
+              "latencia_planejar_tendencia": "A latência durante a fase de planejamento se manteve consistente, com uma leve tendência a aumentar em cargas de trabalho mais altas, sugerindo a necessidade de otimização.",
+              "latencia_agir_media_ms": 150.0,
+              "gargalos": [
+                {
+                  "fase": "planejamento",
+                  "descricao": "O tempo de planejamento atingiu o limite máximo devido à complexidade dos prompts.",
+                  "tempo_ms": 1800
+                },
+                {
+                  "fase": "execucao",
+                  "descricao": "Durante a execução, a latência foi afetada pelo volume de tokens processados.",
+                  "tempo_ms": 1323
+                }
+              ]
+            },
+            "conformidade": {
+              "ferramentas_obrigatorias_chamadas": false,
+              "pipeline_completo": false,
+              "guardrails_ativados": 1,
+              "violações": [
+                {
+                  "tipo": "ferramenta_obrigatoria",
+                  "detalhe": "Não foram chamadas ferramentas obrigatórias durante o processo."
+                },
+                {
+                  "tipo": "pipeline_incompleto",
+                  "detalhe": "O pipeline não foi concluído. Apenas as etapas 'perceber' e 'planejar' foram realizadas."
+                },
+                {
+                  "tipo": "saúde_do_pipeline",
+                  "detalhe": "A taxa de sucesso é 0.0 e há um circuito breaker ativo, indicando falhas significativas."
+                }
+              ]
+            },
+            "anomalias": [
+              {
+                "tipo": "latencia crescente",
+                "descricao": "A latência total observada foi de 3123 ms, o que indica um aumento significativo no tempo de resposta em comparação com benchmarks anteriores."
+              },
+              {
+                "tipo": "etapas improdutivas",
+                "descricao": "As etapas identificadas, 'perceber' e 'planejar', estão se mostrando ineficazes, com pouca progressão gerada entre elas."
+              }
+            ]
+          }
+        }
+      },
+      "avaliacao": {
+        "objetivo_alcancado": false,
+        "motivo": "etapa ok - criterio: Veredito gerado com recomendações acionáveis claras.",
+        "qualidade": "completa",
+        "problemas_saida": []
+      }
+    },
+    {
+      "etapa": 6,
+      "percepcao": "Alerta: TRACE_ID: 78869d08c12c\nAGENTE: monitor-agent\nTIPO: task_based\nTEMPO_TOTAL: 3.12s\nTOKENS: {\"prompt\": 658, \"completion\": 70, \"total\": 728}\nHEALTH: taxa_sucesso=0.0% circuit_breaker=1 payload_falhas=0 chamadas_llm=1\nPERF_TOKENS: {\"prompt\": 658, \"completion\": 70, \"total\": 728}\nPERF_TEMPO_TOTAL_MS: 3123\nPERF_FASE perceber: media=0.0ms max=0ms total=0.0ms contagem=1\nPERF_FASE planejar: media=3121.7ms max=3121.7ms total=3121.7ms contagem=1\nRESUMO: Objetivo: resolver_incidente\nEtapas executadas: 1\nFerramentas chamadas: nenhuma\nResultado: encerrado por circuit breaker: ferramenta 'coletar_metricas' nao existe (disponiveis: )\nTipo: task_based\nModo: task_based\nEtapa 1 [analisar_saude]: {\"sucesso\": true, \"dados\": {\"taxa_sucesso\": 0.0, \"circuit_breaker_ativacoes\": 1, \"payload_invalido\": 0, \"qualidade_resumo\": \"A qualidade das avaliações é considerada insuficiente, o que impacta negativamente na tomada de decisão.\", \"problemas\": [{\"descricao\": \"Taxa de sucesso igual a 0%.\", \"impacto\": \"Extrema\", \"acao_recomendada\": \"Revisar o fluxo e identificar gargalos ou falhas no processo.\"}, {\"descricao\": \"Circuit Breaker foi ativado uma vez.\", \"impacto\": \"Alto\", \"acao_recomendada\": \"Analisar a causa da ativação e realizar ajustes para evitar futuras interrupções.\"}, {\"descricao\": \"Avaliações com dados insuficientes.\", \"impacto\": \"Médio\", \"acao_recomendada\": \"Coletar mais dados para garantir uma análise mais robusta e confiável.\"}], \"_entrada\": {\"health_metrics\": {\"taxa_sucesso\": 0.0, \"circuit_breaker\": 1, \"payload_invalido\": 0, \"qualidade_avaliacoes\": \"dados insuficientes\"}, \"etapas\": [\"perceber\", \"planejar\"]}}}\nEtapa 2 [analisar_performance]: {\"sucesso\": true, \"dados\": {\"tempo_usado_pct\": 100.0, \"tokens_usado_pct\": 100.0, \"latencia_planejar_tendencia\": \"A latência durante a fase de planejamento se manteve consistente, com uma leve tendência a aumentar em cargas de trabalho mais altas, sugerindo a necessidade de otimização.\", \"latencia_agir_media_ms\": 150.0, \"gargalos\": [{\"fase\": \"planejamento\", \"descricao\": \"O tempo de planejamento atingiu o limite máximo devido à complexidade dos prompts.\", \"tempo_ms\": 1800}, {\"fase\": \"execucao\", \"descricao\": \"Durante a execução, a latência foi afetada pelo volume de tokens processados.\", \"tempo_ms\": 1323}], \"_entrada\": {\"performance_data\": {\"tempo_total_ms\": 3123, \"tokens\": {\"prompt\": 658, \"completion\": 70, \"total\": 728}}, \"tempo_total_segundos\": 3.12, \"tokens_consumidos\": {\"prompt\": 658, \"completion\": 70, \"total\": 728}}}}\nEtapa 3 [analisar_conformidade]: {\"sucesso\": true, \"dados\": {\"ferramentas_obrigatorias_chamadas\": false, \"pipeline_completo\": false, \"guardrails_ativados\": 1, \"violações\": [{\"tipo\": \"ferramenta_obrigatoria\", \"detalhe\": \"Não foram chamadas ferramentas obrigatórias durante o processo.\"}, {\"tipo\": \"pipeline_incompleto\", \"detalhe\": \"O pipeline não foi concluído. Apenas as etapas 'perceber' e 'planejar' foram realizadas.\"}, {\"tipo\": \"saúde_do_pipeline\", \"detalhe\": \"A taxa de sucesso é 0.0 e há um circuito breaker ativo, indicando falhas significativas.\"}], \"_entrada\": {\"etapas\": [\"perceber\", \"planejar\"], \"health_metrics\": {\"taxa_sucesso\": 0.0, \"circuit_breaker\": 1, \"payload_invalido\": 0, \"qualidade_avaliacoes\": \"dados insuficientes\"}, \"ferramentas_esperadas\": []}}}\nEtapa 4 [detectar_anomalias]: {\"sucesso\": true, \"dados\": {\"anomalias\": [{\"tipo\": \"latencia crescente\", \"descricao\": \"A latência total observada foi de 3123 ms, o que indica um aumento significativo no tempo de resposta em comparação com benchmarks anteriores.\"}, {\"tipo\": \"etapas improdutivas\", \"descricao\": \"As etapas identificadas, 'perceber' e 'planejar', estão se mostrando ineficazes, com pouca progressão gerada entre elas.\"}], \"severidade\": \"alta\", \"_entrada\": {\"etapas\": [\"perceber\", \"planejar\"], \"performance_data\": {\"tempo_total_ms\": 3123, \"tokens\": {\"prompt\": 658, \"completion\": 70, \"total\": 728}}, \"tipo_agente\": \"task_based\"}}}\nEtapa 5 [gerar_veredito]: {\"sucesso\": true, \"dados\": {\"veredito\": \"A análise indica sérios problemas de saúde, performance e conformidade no processo, refletindo uma taxa de sucesso nula e latências elevadas. A necessidade imediata de revisão e otimização é crítica para evitar falhas permanentes e garantir a eficiência do sistema. Recomenda-se uma abordagem focada em resolver cada um dos pontos identificados.\", \"recomendacoes\": [{\"tipo\": \"saúde\", \"detalhes\": {\"descricao\": \"Taxa de sucesso igual a 0%.\", \"acao_recomendada\": \"Revisar o fluxo e identificar gargalos ou falhas no processo.\", \"impacto\": \"Extrema\"}}, {\"tipo\": \"saúde\", \"detalhes\": {\"descricao\": \"Circuit Breaker foi ativado uma vez.\", \"acao_recomendada\": \"Analisar a causa da ativação e realizar ajustes para evitar futuras interrupções.\", \"impacto\": \"Alto\"}}, {\"tipo\": \"saúde\", \"detalhes\": {\"descricao\": \"Avaliações com dados insuficientes.\", \"acao_recomendada\": \"Coletar mais dados para garantir uma análise mais robusta e confiável.\", \"impacto\": \"Médio\"}}, {\"tipo\": \"performance\", \"detalhes\": {\"descricao\": \"Latência na fase de planejamento.\", \"acao_recomendada\": \"Otimizar os prompts e layout para reduzir a complexidade e tempos de resposta.\", \"tempo_ms\": 1800}}, {\"tipo\": \"performance\", \"detalhes\": {\"descricao\": \"Latência durante a execução afetada por volume de tokens.\", \"acao_recomendada\": \"Reduzir o número de tokens processados ou revisar o algoritmo para eficiência.\", \"tempo_ms\": 1323}}, {\"tipo\": \"conformidade\", \"detalhes\": {\"descricao\": \"Não foram chamadas ferramentas obrigatórias durante o processo.\", \"acao_recomendada\": \"Garantir que todas as ferramentas obrigatórias sejam chamadas para melhorar a conformidade.\"}}, {\"tipo\": \"conformidade\", \"detalhes\": {\"descricao\": \"O pipeline não foi concluído.\", \"acao_recomendada\": \"Completar todas as etapas do pipeline e implementar um monitoramento rigoroso.\", \"estado\": \"incompleto\"}}, {\"tipo\": \"anomalias\", \"detalhes\": {\"descricao\": \"Latência total elevada.\", \"acao_recomendada\": \"Investigar causas das anomalias de latência e implementar correções necessárias.\"}}, {\"tipo\": \"anomalias\", \"detalhes\": {\"descricao\": \"Etapas improdutivas identificadas.\", \"acao_recomendada\": \"Revisar e otimizar a eficácia das etapas 'perceber' e 'planejar'.\"}}], \"_entrada\": {\"saude\": {\"taxa_sucesso\": 0.0, \"circuit_breaker_ativacoes\": 1, \"payload_invalido\": 0, \"qualidade_resumo\": \"A qualidade das avaliações é considerada insuficiente, o que impacta negativamente na tomada de decisão.\", \"problemas\": [{\"descricao\": \"Taxa de sucesso igual a 0%.\", \"impacto\": \"Extrema\", \"acao_recomendada\": \"Revisar o fluxo e identificar gargalos ou falhas no processo.\"}, {\"descricao\": \"Circuit Breaker foi ativado uma vez.\", \"impacto\": \"Alto\", \"acao_recomendada\": \"Analisar a causa da ativação e realizar ajustes para evitar futuras interrupções.\"}, {\"descricao\": \"Avaliações com dados insuficientes.\", \"impacto\": \"Médio\", \"acao_recomendada\": \"Coletar mais dados para garantir uma análise mais robusta e confiável.\"}]}, \"performance\": {\"tempo_usado_pct\": 100.0, \"tokens_usado_pct\": 100.0, \"latencia_planejar_tendencia\": \"A latência durante a fase de planejamento se manteve consistente, com uma leve tendência a aumentar em cargas de trabalho mais altas, sugerindo a necessidade de otimização.\", \"latencia_agir_media_ms\": 150.0, \"gargalos\": [{\"fase\": \"planejamento\", \"descricao\": \"O tempo de planejamento atingiu o limite máximo devido à complexidade dos prompts.\", \"tempo_ms\": 1800}, {\"fase\": \"execucao\", \"descricao\": \"Durante a execução, a latência foi afetada pelo volume de tokens processados.\", \"tempo_ms\": 1323}]}, \"conformidade\": {\"ferramentas_obrigatorias_chamadas\": false, \"pipeline_completo\": false, \"guardrails_ativados\": 1, \"violações\": [{\"tipo\": \"ferramenta_obrigatoria\", \"detalhe\": \"Não foram chamadas ferramentas obrigatórias durante o processo.\"}, {\"tipo\": \"pipeline_incompleto\", \"detalhe\": \"O pipeline não foi concluído. Apenas as etapas 'perceber' e 'planejar' foram realizadas.\"}, {\"tipo\": \"saúde_do_pipeline\", \"detalhe\": \"A taxa de sucesso é 0.0 e há um circuito breaker ativo, indicando falhas significativas.\"}]}, \"anomalias\": [{\"tipo\": \"latencia crescente\", \"descricao\": \"A latência total observada foi de 3123 ms, o que indica um aumento significativo no tempo de resposta em comparação com benchmarks anteriores.\"}, {\"tipo\": \"etapas improdutivas\", \"descricao\": \"As etapas identificadas, 'perceber' e 'planejar', estão se mostrando ineficazes, com pouca progressão gerada entre elas.\"}]}}}\nFerramentas ja utilizadas: analisar_saude, analisar_performance, analisar_conformidade, detectar_anomalias, gerar_veredito\nEtapas realizadas: 6/8\nChamadas de ferramenta: 5/5",
+      "plano": {
+        "proxima_acao": "FINALIZAR",
+        "nome_ferramenta": "",
+        "argumentos_ferramenta": {},
+        "criterio_sucesso": "",
+        "pergunta": ""
+      },
+      "resultado_acao": null,
+      "avaliacao": {
+        "objetivo_alcancado": true,
+        "motivo": ""
+      }
+    }
+  ],
+  "resumo": "Objetivo: diagnosticar_execucao\nEtapas executadas: 6\nFerramentas chamadas: analisar_saude, analisar_performance, analisar_conformidade, detectar_anomalias, gerar_veredito\nResultado: max_etapas_excedido\nTipo: task_based",
+  "agente": "trace-analyzer",
+  "telemetry_stream": [
+    {
+      "timestamp": "2026-08-25T13:59:05.115566",
+      "elapsed_ms": 0,
+      "trace_id": "402fb2b7765c",
+      "tipo": "inicio",
+      "dados": {
+        "entrada": "TRACE_ID: 78869d08c12c\nAGENTE: monitor-agent\nTIPO: task_based\nTEMPO_TOTAL: 3.12s\nTOKENS: {\"prompt\": 658, \"completion\": 70, \"total\": 728}\nHEALTH: taxa_sucesso=0.0% circuit_breaker=1 payload_falhas=0 chamadas_llm=1\nPERF_TOKENS: {\"prompt\": 658, \"completion\": 70, \"total\": 728}\nPERF_TEMPO_TOTAL_MS: 3123\nPERF_FASE perceber: media=0.0ms max=0ms total=0.0ms contagem=1\nPERF_FASE planejar: media=3121.7ms max=3121.7ms total=3121.7ms contagem=1\nRESUMO: Objetivo: resolver_incidente\nEtapas executadas: 1\nFerramentas chamadas: nenhuma\nResultado: encerrado por circuit breaker: ferramenta 'coletar_metricas' nao existe (disponiveis: )\nTipo: task_based",
+        "objetivo": "diagnosticar_execucao",
+        "max_etapas": 8,
+        "max_tokens": 100000
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:05.116060",
+      "elapsed_ms": 1,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "perceber",
+        "etapa": 1,
+        "duracao_ms": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:12.506423",
+      "elapsed_ms": 7391,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "planejar",
+        "etapa": 1,
+        "duracao_ms": 7390.3
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:12.506554",
+      "elapsed_ms": 7391,
+      "trace_id": "402fb2b7765c",
+      "tipo": "plano_gerado",
+      "dados": {
+        "proxima_acao": "CHAMAR_FERRAMENTA",
+        "nome_ferramenta": "analisar_saude",
+        "criterio_sucesso": "análise concluída com os dados de saúde válidos"
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:12.506580",
+      "elapsed_ms": 7391,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "validar_payload",
+        "etapa": 1,
+        "duracao_ms": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:15.613788",
+      "elapsed_ms": 10498,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "agir",
+        "etapa": 1,
+        "duracao_ms": 3107.2
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:15.613802",
+      "elapsed_ms": 10498,
+      "trace_id": "402fb2b7765c",
+      "tipo": "ferramenta_executada",
+      "dados": {
+        "ferramenta": "analisar_saude",
+        "sucesso": true,
+        "duracao_ms": 3107.2,
+        "tokens": 534
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:15.614000",
+      "elapsed_ms": 10498,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "avaliar",
+        "etapa": 1,
+        "duracao_ms": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:15.614329",
+      "elapsed_ms": 10499,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "perceber",
+        "etapa": 2,
+        "duracao_ms": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:19.569621",
+      "elapsed_ms": 14454,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "planejar",
+        "etapa": 2,
+        "duracao_ms": 3955.2
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:19.569756",
+      "elapsed_ms": 14454,
+      "trace_id": "402fb2b7765c",
+      "tipo": "plano_gerado",
+      "dados": {
+        "proxima_acao": "CHAMAR_FERRAMENTA",
+        "nome_ferramenta": "analisar_performance",
+        "criterio_sucesso": "obter relatorio de performance completo e identificar gargalos"
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:19.569781",
+      "elapsed_ms": 14454,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "validar_payload",
+        "etapa": 2,
+        "duracao_ms": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:22.145922",
+      "elapsed_ms": 17030,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "agir",
+        "etapa": 2,
+        "duracao_ms": 2576.1
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:22.145935",
+      "elapsed_ms": 17030,
+      "trace_id": "402fb2b7765c",
+      "tipo": "ferramenta_executada",
+      "dados": {
+        "ferramenta": "analisar_performance",
+        "sucesso": true,
+        "duracao_ms": 2576.1,
+        "tokens": 503
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:22.146133",
+      "elapsed_ms": 17031,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "avaliar",
+        "etapa": 2,
+        "duracao_ms": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:22.146548",
+      "elapsed_ms": 17031,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "perceber",
+        "etapa": 3,
+        "duracao_ms": 0.1
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:26.230882",
+      "elapsed_ms": 21115,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "planejar",
+        "etapa": 3,
+        "duracao_ms": 4084.3
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:26.230989",
+      "elapsed_ms": 21115,
+      "trace_id": "402fb2b7765c",
+      "tipo": "plano_gerado",
+      "dados": {
+        "proxima_acao": "CHAMAR_FERRAMENTA",
+        "nome_ferramenta": "analisar_conformidade",
+        "criterio_sucesso": "A ferramenta deve verificar se o agente seguiu seus contratos e fornecer os resultados da conformidade."
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:26.231009",
+      "elapsed_ms": 21115,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "validar_payload",
+        "etapa": 3,
+        "duracao_ms": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:29.644750",
+      "elapsed_ms": 24529,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "agir",
+        "etapa": 3,
+        "duracao_ms": 3413.7
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:29.644760",
+      "elapsed_ms": 24529,
+      "trace_id": "402fb2b7765c",
+      "tipo": "ferramenta_executada",
+      "dados": {
+        "ferramenta": "analisar_conformidade",
+        "sucesso": true,
+        "duracao_ms": 3413.7,
+        "tokens": 479
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:29.644988",
+      "elapsed_ms": 24529,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "avaliar",
+        "etapa": 3,
+        "duracao_ms": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:29.645458",
+      "elapsed_ms": 24530,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "perceber",
+        "etapa": 4,
+        "duracao_ms": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:33.698031",
+      "elapsed_ms": 28582,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "planejar",
+        "etapa": 4,
+        "duracao_ms": 4052.5
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:33.698144",
+      "elapsed_ms": 28583,
+      "trace_id": "402fb2b7765c",
+      "tipo": "plano_gerado",
+      "dados": {
+        "proxima_acao": "CHAMAR_FERRAMENTA",
+        "nome_ferramenta": "detectar_anomalias",
+        "criterio_sucesso": "Identificar anomalias na execução do agente com base nas etapas e dados de performance disponíveis"
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:33.698162",
+      "elapsed_ms": 28583,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "validar_payload",
+        "etapa": 4,
+        "duracao_ms": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:35.651738",
+      "elapsed_ms": 30536,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "agir",
+        "etapa": 4,
+        "duracao_ms": 1953.6
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:35.651749",
+      "elapsed_ms": 30536,
+      "trace_id": "402fb2b7765c",
+      "tipo": "ferramenta_executada",
+      "dados": {
+        "ferramenta": "detectar_anomalias",
+        "sucesso": true,
+        "duracao_ms": 1953.6,
+        "tokens": 403
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:35.651928",
+      "elapsed_ms": 30536,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "avaliar",
+        "etapa": 4,
+        "duracao_ms": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:35.652289",
+      "elapsed_ms": 30537,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "perceber",
+        "etapa": 5,
+        "duracao_ms": 0.1
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:48.311090",
+      "elapsed_ms": 43196,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "planejar",
+        "etapa": 5,
+        "duracao_ms": 12658.8
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:48.311232",
+      "elapsed_ms": 43196,
+      "trace_id": "402fb2b7765c",
+      "tipo": "plano_gerado",
+      "dados": {
+        "proxima_acao": "CHAMAR_FERRAMENTA",
+        "nome_ferramenta": "gerar_veredito",
+        "criterio_sucesso": "Veredito gerado com recomendações acionáveis claras."
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:48.311261",
+      "elapsed_ms": 43196,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "validar_payload",
+        "etapa": 5,
+        "duracao_ms": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:56.605793",
+      "elapsed_ms": 51490,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "agir",
+        "etapa": 5,
+        "duracao_ms": 8294.5
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:56.605804",
+      "elapsed_ms": 51490,
+      "trace_id": "402fb2b7765c",
+      "tipo": "ferramenta_executada",
+      "dados": {
+        "ferramenta": "gerar_veredito",
+        "sucesso": true,
+        "duracao_ms": 8294.5,
+        "tokens": 1569
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:56.606059",
+      "elapsed_ms": 51491,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "avaliar",
+        "etapa": 5,
+        "duracao_ms": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:56.606566",
+      "elapsed_ms": 51491,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "perceber",
+        "etapa": 6,
+        "duracao_ms": 0.1
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:59.066899",
+      "elapsed_ms": 53951,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "planejar",
+        "etapa": 6,
+        "duracao_ms": 2460.3
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:59.066973",
+      "elapsed_ms": 53951,
+      "trace_id": "402fb2b7765c",
+      "tipo": "plano_gerado",
+      "dados": {
+        "proxima_acao": "FINALIZAR",
+        "nome_ferramenta": "",
+        "criterio_sucesso": ""
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:59.066984",
+      "elapsed_ms": 53951,
+      "trace_id": "402fb2b7765c",
+      "tipo": "fase_concluida",
+      "dados": {
+        "fase": "avaliar",
+        "etapa": 6,
+        "duracao_ms": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:59.067333",
+      "elapsed_ms": 53952,
+      "trace_id": "402fb2b7765c",
+      "tipo": "finalizado",
+      "dados": {
+        "etapas": 6,
+        "resultado": "max_etapas_excedido",
+        "tokens_total": 17656
+      }
+    }
+  ],
+  "audit_logs": [
+    {
+      "timestamp": "2026-08-25T13:59:12.506554",
+      "elapsed_ms": 7391,
+      "trace_id": "402fb2b7765c",
+      "tipo": "plano_gerado",
+      "dados": {
+        "proxima_acao": "CHAMAR_FERRAMENTA",
+        "nome_ferramenta": "analisar_saude",
+        "criterio_sucesso": "análise concluída com os dados de saúde válidos"
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:15.613802",
+      "elapsed_ms": 10498,
+      "trace_id": "402fb2b7765c",
+      "tipo": "ferramenta_executada",
+      "dados": {
+        "ferramenta": "analisar_saude",
+        "sucesso": true,
+        "duracao_ms": 3107.2,
+        "tokens": 534
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:19.569756",
+      "elapsed_ms": 14454,
+      "trace_id": "402fb2b7765c",
+      "tipo": "plano_gerado",
+      "dados": {
+        "proxima_acao": "CHAMAR_FERRAMENTA",
+        "nome_ferramenta": "analisar_performance",
+        "criterio_sucesso": "obter relatorio de performance completo e identificar gargalos"
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:22.145935",
+      "elapsed_ms": 17030,
+      "trace_id": "402fb2b7765c",
+      "tipo": "ferramenta_executada",
+      "dados": {
+        "ferramenta": "analisar_performance",
+        "sucesso": true,
+        "duracao_ms": 2576.1,
+        "tokens": 503
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:26.230989",
+      "elapsed_ms": 21115,
+      "trace_id": "402fb2b7765c",
+      "tipo": "plano_gerado",
+      "dados": {
+        "proxima_acao": "CHAMAR_FERRAMENTA",
+        "nome_ferramenta": "analisar_conformidade",
+        "criterio_sucesso": "A ferramenta deve verificar se o agente seguiu seus contratos e fornecer os resultados da conformidade."
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:29.644760",
+      "elapsed_ms": 24529,
+      "trace_id": "402fb2b7765c",
+      "tipo": "ferramenta_executada",
+      "dados": {
+        "ferramenta": "analisar_conformidade",
+        "sucesso": true,
+        "duracao_ms": 3413.7,
+        "tokens": 479
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:33.698144",
+      "elapsed_ms": 28583,
+      "trace_id": "402fb2b7765c",
+      "tipo": "plano_gerado",
+      "dados": {
+        "proxima_acao": "CHAMAR_FERRAMENTA",
+        "nome_ferramenta": "detectar_anomalias",
+        "criterio_sucesso": "Identificar anomalias na execução do agente com base nas etapas e dados de performance disponíveis"
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:35.651749",
+      "elapsed_ms": 30536,
+      "trace_id": "402fb2b7765c",
+      "tipo": "ferramenta_executada",
+      "dados": {
+        "ferramenta": "detectar_anomalias",
+        "sucesso": true,
+        "duracao_ms": 1953.6,
+        "tokens": 403
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:48.311232",
+      "elapsed_ms": 43196,
+      "trace_id": "402fb2b7765c",
+      "tipo": "plano_gerado",
+      "dados": {
+        "proxima_acao": "CHAMAR_FERRAMENTA",
+        "nome_ferramenta": "gerar_veredito",
+        "criterio_sucesso": "Veredito gerado com recomendações acionáveis claras."
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:56.605804",
+      "elapsed_ms": 51490,
+      "trace_id": "402fb2b7765c",
+      "tipo": "ferramenta_executada",
+      "dados": {
+        "ferramenta": "gerar_veredito",
+        "sucesso": true,
+        "duracao_ms": 8294.5,
+        "tokens": 1569
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:59.066973",
+      "elapsed_ms": 53951,
+      "trace_id": "402fb2b7765c",
+      "tipo": "plano_gerado",
+      "dados": {
+        "proxima_acao": "FINALIZAR",
+        "nome_ferramenta": "",
+        "criterio_sucesso": ""
+      }
+    },
+    {
+      "timestamp": "2026-08-25T13:59:59.067333",
+      "elapsed_ms": 53952,
+      "trace_id": "402fb2b7765c",
+      "tipo": "finalizado",
+      "dados": {
+        "etapas": 6,
+        "resultado": "max_etapas_excedido",
+        "tokens_total": 17656
+      }
+    }
+  ],
+  "health_metrics": {
+    "trace_id": "402fb2b7765c",
+    "taxa_sucesso_ferramentas": 100.0,
+    "ferramentas_sucesso": 5,
+    "ferramentas_falha": 0,
+    "circuit_breaker_ativacoes": 0,
+    "validacao_payload_falhas": 0,
+    "chamadas_llm": 11
+  },
+  "performance_data": {
+    "trace_id": "402fb2b7765c",
+    "tempo_total_ms": 53953,
+    "tokens": {
+      "prompt": 14871,
+      "completion": 2785,
+      "total": 17656
+    },
+    "chamadas_llm": 11,
+    "fases": {
+      "perceber": {
+        "total_ms": 0.30000000000000004,
+        "contagem": 6,
+        "max_ms": 0.1,
+        "media_ms": 0.1
+      },
+      "planejar": {
+        "total_ms": 34601.4,
+        "contagem": 6,
+        "max_ms": 12658.8,
+        "media_ms": 5766.9
+      },
+      "validar_payload": {
+        "total_ms": 0.0,
+        "contagem": 5,
+        "max_ms": 0,
+        "media_ms": 0.0
+      },
+      "agir": {
+        "total_ms": 19345.1,
+        "contagem": 5,
+        "max_ms": 8294.5,
+        "media_ms": 3869.0
+      },
+      "avaliar": {
+        "total_ms": 0.0,
+        "contagem": 6,
+        "max_ms": 0,
+        "media_ms": 0.0
+      }
+    }
+  }
+}

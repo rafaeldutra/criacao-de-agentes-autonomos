@@ -1,119 +1,34 @@
 {
-  "trace_id": "833f718e6087",
-  "tipo_agente": "interactive",
-  "entrada": "alerta de latencia no servico de pagamentos",
+  "trace_id": "78869d08c12c",
+  "tipo_agente": "task_based",
+  "entrada": "alerta de latencia",
   "evento": null,
-  "tempo_total_segundos": 170.8,
+  "tempo_total_segundos": 3.12,
   "tokens_consumidos": {
-    "prompt": 2031,
-    "completion": 348,
-    "total": 2379
+    "prompt": 658,
+    "completion": 70,
+    "total": 728
   },
-  "etapas": [
-    {
-      "etapa": 1,
-      "percepcao": "Alerta: alerta de latencia no servico de pagamentos\nModo: interactive\nEtapas realizadas: 1/10\nChamadas de ferramenta: 0/10",
-      "plano": {
-        "proxima_acao": "PERGUNTAR_USUARIO",
-        "nome_ferramenta": "",
-        "argumentos_ferramenta": {},
-        "criterio_sucesso": "receber informações sobre a latência e o que o usuário gostaria de fazer a respeito",
-        "pergunta": "Você pode fornecer mais informações sobre a latência no serviço de pagamentos? O que você gostaria que eu fizesse a respeito?"
-      },
-      "resultado_acao": {
-        "sucesso": true,
-        "dados": {
-          "resposta_usuario": "alta, esta tudo dando deadlock, gargalo no banco de dados"
-        }
-      },
-      "avaliacao": {
-        "objetivo_alcancado": false,
-        "motivo": "aguardando resposta do usuario"
-      }
-    },
-    {
-      "etapa": 2,
-      "percepcao": "Alerta: alerta de latencia no servico de pagamentos\nModo: interactive\nEtapa 1 []: {\"sucesso\": true, \"dados\": {\"resposta_usuario\": \"alta, esta tudo dando deadlock, gargalo no banco de dados\"}}\nEtapas realizadas: 2/10\nChamadas de ferramenta: 0/10",
-      "plano": {
-        "proxima_acao": "PERGUNTAR_USUARIO",
-        "nome_ferramenta": "",
-        "argumentos_ferramenta": {},
-        "criterio_sucesso": "receber informações adicionais do usuário sobre o problema",
-        "pergunta": "Quais ações foram tomadas até agora para resolver o problema de latência no serviço de pagamentos?"
-      },
-      "resultado_acao": {
-        "sucesso": true,
-        "dados": {
-          "resposta_usuario": "até agora nada foi feito"
-        }
-      },
-      "avaliacao": {
-        "objetivo_alcancado": false,
-        "motivo": "aguardando resposta do usuario"
-      }
-    },
-    {
-      "etapa": 3,
-      "percepcao": "Alerta: alerta de latencia no servico de pagamentos\nModo: interactive\nEtapa 1 []: {\"sucesso\": true, \"dados\": {\"resposta_usuario\": \"alta, esta tudo dando deadlock, gargalo no banco de dados\"}}\nEtapa 2 []: {\"sucesso\": true, \"dados\": {\"resposta_usuario\": \"até agora nada foi feito\"}}\nEtapas realizadas: 3/10\nChamadas de ferramenta: 0/10",
-      "plano": {
-        "proxima_acao": "PERGUNTAR_USUARIO",
-        "nome_ferramenta": "",
-        "argumentos_ferramenta": {},
-        "criterio_sucesso": "obter a confirmação do usuário sobre a natureza do problema",
-        "pergunta": "Qual seria a prioridade de resolver o problema de latência no serviço de pagamentos? Baixa, Média ou Alta?"
-      },
-      "resultado_acao": {
-        "sucesso": true,
-        "dados": {
-          "resposta_usuario": "alta"
-        }
-      },
-      "avaliacao": {
-        "objetivo_alcancado": false,
-        "motivo": "aguardando resposta do usuario"
-      }
-    },
-    {
-      "etapa": 4,
-      "percepcao": "Alerta: alerta de latencia no servico de pagamentos\nModo: interactive\nEtapa 1 []: {\"sucesso\": true, \"dados\": {\"resposta_usuario\": \"alta, esta tudo dando deadlock, gargalo no banco de dados\"}}\nEtapa 2 []: {\"sucesso\": true, \"dados\": {\"resposta_usuario\": \"até agora nada foi feito\"}}\nEtapa 3 []: {\"sucesso\": true, \"dados\": {\"resposta_usuario\": \"alta\"}}\nEtapas realizadas: 4/10\nChamadas de ferramenta: 0/10",
-      "plano": {
-        "proxima_acao": "PERGUNTAR_USUARIO",
-        "nome_ferramenta": "",
-        "argumentos_ferramenta": {},
-        "criterio_sucesso": "obter mais informações sobre possíveis soluções para o problema de latência",
-        "pergunta": "Quais ações você considera necessárias para resolver o problema de alta latência no serviço de pagamentos?"
-      },
-      "resultado_acao": {
-        "sucesso": true,
-        "dados": {
-          "resposta_usuario": "verificar se algum houve algum deploy recente na aplicação"
-        }
-      },
-      "avaliacao": {
-        "objetivo_alcancado": false,
-        "motivo": "aguardando resposta do usuario"
-      }
-    }
-  ],
-  "resumo": "Objetivo: desconhecido\nEtapas executadas: 5\nFerramentas chamadas: nenhuma\nResultado: encerrado por limite de tempo\nTipo: interactive",
+  "etapas": [],
+  "resumo": "Objetivo: resolver_incidente\nEtapas executadas: 1\nFerramentas chamadas: nenhuma\nResultado: encerrado por circuit breaker: ferramenta 'coletar_metricas' nao existe (disponiveis: )\nTipo: task_based",
   "agente": "monitor-agent",
   "telemetry_stream": [
     {
-      "timestamp": "2026-08-22T17:38:30.476145",
+      "timestamp": "2026-08-25T13:57:59.537721",
       "elapsed_ms": 0,
-      "trace_id": "833f718e6087",
+      "trace_id": "78869d08c12c",
       "tipo": "inicio",
       "dados": {
-        "entrada": "alerta de latencia no servico de pagamentos",
-        "objetivo": "desconhecido",
+        "entrada": "alerta de latencia",
+        "objetivo": "resolver_incidente",
         "max_etapas": 10,
         "max_tokens": 50000
       }
     },
     {
-      "timestamp": "2026-08-22T17:38:30.477276",
+      "timestamp": "2026-08-25T13:57:59.538285",
       "elapsed_ms": 1,
-      "trace_id": "833f718e6087",
+      "trace_id": "78869d08c12c",
       "tipo": "fase_concluida",
       "dados": {
         "fase": "perceber",
@@ -122,234 +37,89 @@
       }
     },
     {
-      "timestamp": "2026-08-22T17:38:37.329064",
-      "elapsed_ms": 6853,
-      "trace_id": "833f718e6087",
+      "timestamp": "2026-08-25T13:58:02.660109",
+      "elapsed_ms": 3122,
+      "trace_id": "78869d08c12c",
       "tipo": "fase_concluida",
       "dados": {
         "fase": "planejar",
         "etapa": 1,
-        "duracao_ms": 6851.7
+        "duracao_ms": 3121.7
       }
     },
     {
-      "timestamp": "2026-08-22T17:38:37.329576",
-      "elapsed_ms": 6853,
-      "trace_id": "833f718e6087",
-      "tipo": "plano_gerado",
+      "timestamp": "2026-08-25T13:58:02.660195",
+      "elapsed_ms": 3122,
+      "trace_id": "78869d08c12c",
+      "tipo": "circuit_breaker",
       "dados": {
-        "proxima_acao": "PERGUNTAR_USUARIO",
-        "nome_ferramenta": "",
-        "criterio_sucesso": "receber informações sobre a latência e o que o usuário gostaria de fazer a respeito"
+        "motivo": "ferramenta 'coletar_metricas' nao existe (disponiveis: )"
       }
     },
     {
-      "timestamp": "2026-08-22T17:39:10.158525",
-      "elapsed_ms": 39682,
-      "trace_id": "833f718e6087",
-      "tipo": "fase_concluida",
-      "dados": {
-        "fase": "perceber",
-        "etapa": 2,
-        "duracao_ms": 0.2
-      }
-    },
-    {
-      "timestamp": "2026-08-22T17:39:12.245972",
-      "elapsed_ms": 41770,
-      "trace_id": "833f718e6087",
-      "tipo": "fase_concluida",
-      "dados": {
-        "fase": "planejar",
-        "etapa": 2,
-        "duracao_ms": 2087.3
-      }
-    },
-    {
-      "timestamp": "2026-08-22T17:39:12.246179",
-      "elapsed_ms": 41770,
-      "trace_id": "833f718e6087",
-      "tipo": "plano_gerado",
-      "dados": {
-        "proxima_acao": "PERGUNTAR_USUARIO",
-        "nome_ferramenta": "",
-        "criterio_sucesso": "receber informações adicionais do usuário sobre o problema"
-      }
-    },
-    {
-      "timestamp": "2026-08-22T17:40:18.334634",
-      "elapsed_ms": 107859,
-      "trace_id": "833f718e6087",
-      "tipo": "fase_concluida",
-      "dados": {
-        "fase": "perceber",
-        "etapa": 3,
-        "duracao_ms": 0.1
-      }
-    },
-    {
-      "timestamp": "2026-08-22T17:40:20.912269",
-      "elapsed_ms": 110436,
-      "trace_id": "833f718e6087",
-      "tipo": "fase_concluida",
-      "dados": {
-        "fase": "planejar",
-        "etapa": 3,
-        "duracao_ms": 2577.5
-      }
-    },
-    {
-      "timestamp": "2026-08-22T17:40:20.912442",
-      "elapsed_ms": 110436,
-      "trace_id": "833f718e6087",
-      "tipo": "plano_gerado",
-      "dados": {
-        "proxima_acao": "PERGUNTAR_USUARIO",
-        "nome_ferramenta": "",
-        "criterio_sucesso": "obter a confirmação do usuário sobre a natureza do problema"
-      }
-    },
-    {
-      "timestamp": "2026-08-22T17:40:29.517817",
-      "elapsed_ms": 119042,
-      "trace_id": "833f718e6087",
-      "tipo": "fase_concluida",
-      "dados": {
-        "fase": "perceber",
-        "etapa": 4,
-        "duracao_ms": 0.1
-      }
-    },
-    {
-      "timestamp": "2026-08-22T17:40:30.831746",
-      "elapsed_ms": 120356,
-      "trace_id": "833f718e6087",
-      "tipo": "fase_concluida",
-      "dados": {
-        "fase": "planejar",
-        "etapa": 4,
-        "duracao_ms": 1313.8
-      }
-    },
-    {
-      "timestamp": "2026-08-22T17:40:30.831945",
-      "elapsed_ms": 120356,
-      "trace_id": "833f718e6087",
-      "tipo": "plano_gerado",
-      "dados": {
-        "proxima_acao": "PERGUNTAR_USUARIO",
-        "nome_ferramenta": "",
-        "criterio_sucesso": "obter mais informações sobre possíveis soluções para o problema de latência"
-      }
-    },
-    {
-      "timestamp": "2026-08-22T17:41:21.278205",
-      "elapsed_ms": 170802,
-      "trace_id": "833f718e6087",
-      "tipo": "limite_tempo_excedido",
-      "dados": {
-        "segundos": 120
-      }
-    },
-    {
-      "timestamp": "2026-08-22T17:41:21.278244",
-      "elapsed_ms": 170802,
-      "trace_id": "833f718e6087",
+      "timestamp": "2026-08-25T13:58:02.660241",
+      "elapsed_ms": 3123,
+      "trace_id": "78869d08c12c",
       "tipo": "finalizado",
       "dados": {
-        "etapas": 5,
-        "resultado": "encerrado por limite de tempo",
-        "tokens_total": 2379
+        "etapas": 1,
+        "resultado": "encerrado por circuit breaker: ferramenta 'coletar_metricas' nao existe (disponiveis: )",
+        "tokens_total": 728
       }
     }
   ],
   "audit_logs": [
     {
-      "timestamp": "2026-08-22T17:38:37.329576",
-      "elapsed_ms": 6853,
-      "trace_id": "833f718e6087",
-      "tipo": "plano_gerado",
+      "timestamp": "2026-08-25T13:58:02.660195",
+      "elapsed_ms": 3122,
+      "trace_id": "78869d08c12c",
+      "tipo": "circuit_breaker",
       "dados": {
-        "proxima_acao": "PERGUNTAR_USUARIO",
-        "nome_ferramenta": "",
-        "criterio_sucesso": "receber informações sobre a latência e o que o usuário gostaria de fazer a respeito"
+        "motivo": "ferramenta 'coletar_metricas' nao existe (disponiveis: )"
       }
     },
     {
-      "timestamp": "2026-08-22T17:39:12.246179",
-      "elapsed_ms": 41770,
-      "trace_id": "833f718e6087",
-      "tipo": "plano_gerado",
-      "dados": {
-        "proxima_acao": "PERGUNTAR_USUARIO",
-        "nome_ferramenta": "",
-        "criterio_sucesso": "receber informações adicionais do usuário sobre o problema"
-      }
-    },
-    {
-      "timestamp": "2026-08-22T17:40:20.912442",
-      "elapsed_ms": 110436,
-      "trace_id": "833f718e6087",
-      "tipo": "plano_gerado",
-      "dados": {
-        "proxima_acao": "PERGUNTAR_USUARIO",
-        "nome_ferramenta": "",
-        "criterio_sucesso": "obter a confirmação do usuário sobre a natureza do problema"
-      }
-    },
-    {
-      "timestamp": "2026-08-22T17:40:30.831945",
-      "elapsed_ms": 120356,
-      "trace_id": "833f718e6087",
-      "tipo": "plano_gerado",
-      "dados": {
-        "proxima_acao": "PERGUNTAR_USUARIO",
-        "nome_ferramenta": "",
-        "criterio_sucesso": "obter mais informações sobre possíveis soluções para o problema de latência"
-      }
-    },
-    {
-      "timestamp": "2026-08-22T17:41:21.278244",
-      "elapsed_ms": 170802,
-      "trace_id": "833f718e6087",
+      "timestamp": "2026-08-25T13:58:02.660241",
+      "elapsed_ms": 3123,
+      "trace_id": "78869d08c12c",
       "tipo": "finalizado",
       "dados": {
-        "etapas": 5,
-        "resultado": "encerrado por limite de tempo",
-        "tokens_total": 2379
+        "etapas": 1,
+        "resultado": "encerrado por circuit breaker: ferramenta 'coletar_metricas' nao existe (disponiveis: )",
+        "tokens_total": 728
       }
     }
   ],
   "health_metrics": {
-    "trace_id": "833f718e6087",
+    "trace_id": "78869d08c12c",
     "taxa_sucesso_ferramentas": 0.0,
     "ferramentas_sucesso": 0,
     "ferramentas_falha": 0,
-    "circuit_breaker_ativacoes": 0,
+    "circuit_breaker_ativacoes": 1,
     "validacao_payload_falhas": 0,
-    "chamadas_llm": 4
+    "chamadas_llm": 1
   },
   "performance_data": {
-    "trace_id": "833f718e6087",
-    "tempo_total_ms": 170805,
+    "trace_id": "78869d08c12c",
+    "tempo_total_ms": 3123,
     "tokens": {
-      "prompt": 2031,
-      "completion": 348,
-      "total": 2379
+      "prompt": 658,
+      "completion": 70,
+      "total": 728
     },
-    "chamadas_llm": 4,
+    "chamadas_llm": 1,
     "fases": {
       "perceber": {
-        "total_ms": 0.4,
-        "contagem": 4,
-        "max_ms": 0.2,
-        "media_ms": 0.1
+        "total_ms": 0.0,
+        "contagem": 1,
+        "max_ms": 0,
+        "media_ms": 0.0
       },
       "planejar": {
-        "total_ms": 12830.3,
-        "contagem": 4,
-        "max_ms": 6851.7,
-        "media_ms": 3207.6
+        "total_ms": 3121.7,
+        "contagem": 1,
+        "max_ms": 3121.7,
+        "media_ms": 3121.7
       }
     }
   }
